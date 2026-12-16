@@ -32,8 +32,11 @@ refuses a broad 24h crash worse than -8%).
 
 ## Results
 
-See [GRADE.md](GRADE.md) for the local dev grade versus the buy-and-hold
-and hold-cash baselines, split-half and fee-stress checks.
+Dev grade (kit harness, 136 hourly bars): **+37.42 USDC** net PnL, 18 trades,
+0.19% max drawdown — versus buy-and-hold **-869.34**, hold-cash 0, and the
+house rsi-bollinger baseline -56.49. At 2x fees it still makes +18.58.
+See [GRADE.md](GRADE.md) for the full record, split-half, sliding-72h and
+fee-stress checks.
 
 ## Layout
 
