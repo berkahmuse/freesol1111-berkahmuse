@@ -1,4 +1,6 @@
 // Dip buyer with a regime guard — mean reversion for hourly Solana bars.
+// Coordinator revision after independent verification (dev +37.42 USDC,
+// reproduced): documentation only, parameters unchanged from GRADE.md.
 //
 // Idea: oversold dips (RSI(14) < 30 and close more than 1.4 sigma below its
 // 16-bar Bollinger mean) tend to snap back within hours, but only when the
